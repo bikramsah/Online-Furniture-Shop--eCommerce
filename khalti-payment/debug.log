@@ -1,0 +1,43 @@
+Session khalti_txn: Array
+(
+    [order_id] => ORDER_687d0caa1e784
+    [user_id] => 14
+    [amount_rs] => 10900
+    [phone] => 9800000000
+    [email] => pooja@gmail.com
+)
+Final order info: Array
+(
+    [order_id] => ORDER_687d0caa1e784
+    [user_id] => 14
+    [amount_rs] => 10900
+    [phone] => 9800000000
+    [email] => pooja@gmail.com
+)
+Session khalti_txn: Array
+(
+    [order_id] => ORDER_687d0e6f509c3
+    [user_id] => 14
+    [amount_rs] => 10900
+    [phone] => 9800000000
+    [email] => pooja@gmail.com
+)
+Final order info: Array
+(
+    [order_id] => ORDER_687d0e6f509c3
+    [user_id] => 14
+    [amount_rs] => 10900
+    [phone] => 9800000000
+    [email] => pooja@gmail.com
+)
+Warning: Order not found or does not belong to user. orderId=ORDER_687d0fcdc63bd, userId=14
+Updating orderId=ORDER_687d0fcdc63bd for userId=14
+No rows updated. Check if orderId=ORDER_687d0fcdc63bd and userId=14 exist.
+Warning: Order not found or does not belong to user. orderId=ORDER_687d105d1232b, userId=14
+Updating orderId=ORDER_687d105d1232b for userId=14
+No rows updated. Check if orderId=ORDER_687d105d1232b and userId=14 exist.
+Cannot insert order items. Order ID ORDER_687d105d1232b not found.
+Warning: Order not found or does not belong to user. orderId=ORDER_68dd3d5a41bed, userId=14
+Updating orderId=ORDER_68dd3d5a41bed for userId=14
+No rows updated. Check if orderId=ORDER_68dd3d5a41bed and userId=14 exist.
+Cannot insert order items. Order ID ORDER_68dd3d5a41bed not found.
